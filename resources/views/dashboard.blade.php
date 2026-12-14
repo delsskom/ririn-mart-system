@@ -691,7 +691,7 @@
                 <p>Lakukan pengujian FP-Growth dan Apriori.</p>
             </a>
 
-            <a href="{{ route('analysis.index') }}" class="quick-card">
+            <a href="{{ route('comparison.index') }}" class="quick-card">
                 <div class="quick-icon">⇄</div>
                 <strong>Hasil Perbandingan</strong>
                 <p>Lihat perbandingan hasil kedua algoritma.</p>
